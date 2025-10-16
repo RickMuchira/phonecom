@@ -1,11 +1,8 @@
-
 import React, { useEffect } from "react";
-import WelcomeOverlay from "@/components/WelcomeOverlay";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import About from "@/components/About";
 import Services from "@/components/Services";
-// ...existing code...
 import Testimonials from "@/components/Testimonials";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
@@ -58,13 +55,11 @@ const Index = () => {
 
   return (
     <div className="min-h-screen">
-      <WelcomeOverlay />
       <Navbar />
       <main className="space-y-0"> {/* No spacing between sections for seamless flow */}
         <Hero />
         <About />
         <Services />
-  {/* Gallery section removed */}
         <Testimonials />
         <Contact />
       </main>

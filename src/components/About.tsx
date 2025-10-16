@@ -84,7 +84,7 @@ const About = () => {
           
           <div className="animate-on-scroll">
             <img 
-              src="/lovable-uploads/kenya-team.jpg" 
+              src="/kenya-team.jpg" 
               alt="PhoneCom Trading Team" 
               className="rounded-lg shadow-lg w-full h-auto"
             />

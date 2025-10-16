@@ -40,7 +40,7 @@ const Services = () => {
         "Remote monitoring via mobile app",
         "Motion detection alerts"
       ],
-      image: "/lovable-uploads/orangecctv.mp4"
+      image: "/orangecctv.mp4"
     },
     {
       icon: Shield,
@@ -52,7 +52,7 @@ const Services = () => {
         "Time-based access control",
         "Audit trail reporting"
       ],
-      image: "/lovable-uploads/accesscontrol.mp4"
+      image: "/accesscontrol.mp4"
     },
     {
       icon: Phone,
@@ -64,7 +64,7 @@ const Services = () => {
         "Call recording & analytics",
         "Mobile app connectivity"
       ],
-      image: "/lovable-uploads/ipabxsystem.jpeg"
+      image: "/ipabxsystem.jpeg"
     },
     {
       icon: Server,
@@ -76,7 +76,7 @@ const Services = () => {
         "Easy migration path",
         "Reliable analog backup"
       ],
-      image: "/lovable-uploads/analogipbax.png"
+      image: "/analogipbax.png"
     },
     {
       icon: Monitor,
@@ -88,7 +88,7 @@ const Services = () => {
         "Multi-line support",
         "Warranty & support included"
       ],
-      image: "/lovable-uploads/telephoneset.jpeg"
+      image: "/telephoneset.jpeg"
     },
     {
       icon: Network,
@@ -100,7 +100,7 @@ const Services = () => {
         "Network security implementation",
         "Performance optimization"
       ],
-      image: "/lovable-uploads/networking.jpeg"
+      image: "/networking.jpeg"
     },
     {
       icon: Wifi,
@@ -112,7 +112,7 @@ const Services = () => {
         "Remote area coverage",
         "24/7 technical support"
       ],
-      image: "/lovable-uploads/starlink.jpeg"
+      image: "/starlink.jpeg"
     }
   ];
 

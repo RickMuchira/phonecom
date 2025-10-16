@@ -62,7 +62,7 @@ const Navbar = () => {
         </a>
 
         {/* Desktop Navigation */}
-        <nav className="hidden md:flex space-x-8">
+        <nav className="hidden md:flex space-x-6">
           <a 
             href="#" 
             className="nav-link"
@@ -75,7 +75,6 @@ const Navbar = () => {
           </a>
           <a href="#about" className="nav-link">About</a>
           <a href="#services" className="nav-link">Services</a>
-          {/* Gallery link removed */}
           <a href="#contact" className="nav-link">Contact</a>
         </nav>
 
@@ -89,15 +88,15 @@ const Navbar = () => {
         </button>
       </div>
 
-      {/* Mobile Navigation - improved for better touch experience */}
+      {/* Mobile Navigation - compact dropdown style */}
       <div className={cn(
-        "fixed inset-0 z-40 bg-white flex flex-col pt-16 px-6 md:hidden transition-all duration-300 ease-in-out",
-        isMenuOpen ? "opacity-100 translate-x-0" : "opacity-0 translate-x-full pointer-events-none"
+        "absolute top-full left-0 right-0 z-40 bg-white shadow-lg border-t md:hidden transition-all duration-300 ease-in-out",
+        isMenuOpen ? "opacity-100 translate-y-0" : "opacity-0 -translate-y-4 pointer-events-none"
       )}>
-        <nav className="flex flex-col space-y-8 items-center mt-8">
+        <nav className="flex flex-col py-4 px-6 space-y-2">
           <a 
             href="#" 
-            className="text-xl font-medium py-3 px-6 w-full text-center rounded-lg hover:bg-gray-100" 
+            className="text-lg font-medium py-3 px-4 rounded-lg hover:bg-gray-50 transition-colors duration-200" 
             onClick={(e) => {
               e.preventDefault();
               scrollToTop();
@@ -109,7 +108,7 @@ const Navbar = () => {
           </a>
           <a 
             href="#about" 
-            className="text-xl font-medium py-3 px-6 w-full text-center rounded-lg hover:bg-gray-100" 
+            className="text-lg font-medium py-3 px-4 rounded-lg hover:bg-gray-50 transition-colors duration-200" 
             onClick={() => {
               setIsMenuOpen(false);
               document.body.style.overflow = '';
@@ -119,7 +118,7 @@ const Navbar = () => {
           </a>
           <a 
             href="#services" 
-            className="text-xl font-medium py-3 px-6 w-full text-center rounded-lg hover:bg-gray-100" 
+            className="text-lg font-medium py-3 px-4 rounded-lg hover:bg-gray-50 transition-colors duration-200" 
             onClick={() => {
               setIsMenuOpen(false);
               document.body.style.overflow = '';
@@ -128,18 +127,8 @@ const Navbar = () => {
             Services
           </a>
           <a 
-            // href removed
-            className="text-xl font-medium py-3 px-6 w-full text-center rounded-lg hover:bg-gray-100" 
-            onClick={() => {
-              setIsMenuOpen(false);
-              document.body.style.overflow = '';
-            }}
-          >
-            {/* Gallery text removed */}
-          </a>
-          <a 
             href="#contact" 
-            className="text-xl font-medium py-3 px-6 w-full text-center rounded-lg hover:bg-gray-100" 
+            className="text-lg font-medium py-3 px-4 rounded-lg hover:bg-gray-50 transition-colors duration-200" 
             onClick={() => {
               setIsMenuOpen(false);
               document.body.style.overflow = '';

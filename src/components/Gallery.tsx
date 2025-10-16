@@ -43,48 +43,48 @@ const Gallery = () => {
       id: 1,
       title: "Office CCTV Installation",
       category: "cctv",
-      beforeImage: "/lovable-uploads/af412c03-21e4-4856-82ff-d1a975dc84a9.png",
-      afterImage: "/lovable-uploads/c3d5522b-6886-4b75-8ffc-d020016bb9c2.png",
+      beforeImage: "/af412c03-21e4-4856-82ff-d1a975dc84a9.png",
+      afterImage: "/c3d5522b-6886-4b75-8ffc-d020016bb9c2.png",
       description: "Complete surveillance system for 50-person office"
     },
     {
       id: 2,
       title: "Biometric Access Control",
       category: "access",
-      beforeImage: "/lovable-uploads/dc13e94f-beeb-4671-8a22-0968498cdb4c.png",
-      afterImage: "/lovable-uploads/22d31f51-c174-40a7-bd95-00e4ad00eaf3.png",
+      beforeImage: "/dc13e94f-beeb-4671-8a22-0968498cdb4c.png",
+      afterImage: "/22d31f51-c174-40a7-bd95-00e4ad00eaf3.png",
       description: "Fingerprint access system for corporate building"
     },
     {
       id: 3,
       title: "Network Infrastructure",
       category: "networking",
-      beforeImage: "/lovable-uploads/5663820f-6c97-4492-9210-9eaa1a8dc415.png",
-      afterImage: "/lovable-uploads/af412c03-21e4-4856-82ff-d1a975dc84a9.png",
+      beforeImage: "/5663820f-6c97-4492-9210-9eaa1a8dc415.png",
+      afterImage: "/af412c03-21e4-4856-82ff-d1a975dc84a9.png",
       description: "Enterprise network setup with fiber optic backbone"
     },
     {
       id: 4,
       title: "IP Phone System",
       category: "phones",
-      beforeImage: "/lovable-uploads/c3d5522b-6886-4b75-8ffc-d020016bb9c2.png",
-      afterImage: "/lovable-uploads/dc13e94f-beeb-4671-8a22-0968498cdb4c.png",
+      beforeImage: "/c3d5522b-6886-4b75-8ffc-d020016bb9c2.png",
+      afterImage: "/dc13e94f-beeb-4671-8a22-0968498cdb4c.png",
       description: "VoIP system implementation for call center"
     },
     {
       id: 5,
       title: "Residential Security",
       category: "cctv",
-      beforeImage: "/lovable-uploads/22d31f51-c174-40a7-bd95-00e4ad00eaf3.png",
-      afterImage: "/lovable-uploads/5663820f-6c97-4492-9210-9eaa1a8dc415.png",
+      beforeImage: "/22d31f51-c174-40a7-bd95-00e4ad00eaf3.png",
+      afterImage: "/5663820f-6c97-4492-9210-9eaa1a8dc415.png",
       description: "Home security system with mobile monitoring"
     },
     {
       id: 6,
       title: "Warehouse Network",
       category: "networking",
-      beforeImage: "/lovable-uploads/af412c03-21e4-4856-82ff-d1a975dc84a9.png",
-      afterImage: "/lovable-uploads/c3d5522b-6886-4b75-8ffc-d020016bb9c2.png",
+      beforeImage: "/af412c03-21e4-4856-82ff-d1a975dc84a9.png",
+      afterImage: "/c3d5522b-6886-4b75-8ffc-d020016bb9c2.png",
       description: "Industrial-grade networking for logistics center"
     }
   ];
